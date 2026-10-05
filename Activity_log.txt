@@ -5239,3 +5239,16 @@ Improve on: The answer lacks detail on real-time data, modulation, comfort, and 
 Score: 70%
 
 ------------------------------------------------------------
+Timestamp:    2026-10-05 14:55:47
+Name:         ABCD
+Question:      What does the Intelligent Building Management System (IBMS) utilize to replace fixed schedules and rule sets?  
+
+Modal Answer:  It uses data-driven autonomy and continuous learning through analytics.
+Student Ans:  Intelligent Building Management System (IBMS) utilize flexible schedules and rules
+
+GPT Feedback:
+Right points: None noted.
+Improve on: The answer does not address the key aspects of data-driven autonomy and continuous learning through analytics. It should mention these concepts specifically.
+Score: 60%
+
+------------------------------------------------------------
