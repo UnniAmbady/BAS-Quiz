@@ -5252,3 +5252,17 @@ Improve on: The answer does not address the key aspects of data-driven autonomy 
 Score: 60%
 
 ------------------------------------------------------------
+Timestamp:    2026-12-21 23:54:59
+Name:         ABCD
+Question:      What is the primary role of carbon-dioxide sensors in a Building Automation System (BAS)?
+
+
+Modal Answer:  They serve as a reliable proxy for human occupancy intensity to enable demand-controlled ventilation.
+Student Ans:  the primary role of carbon-dioxide sensors in a Building Automation System is to measure the level of CO2 and adjust the air input by modulating the air supply 
+
+GPT Feedback:
+Right points: They measure the level of CO2. They adjust the air input.
+Improve on: The answer lacks emphasis on "proxy for human occupancy intensity." It should mention "demand-controlled ventilation."
+Score: 85%
+
+------------------------------------------------------------
